@@ -1,8 +1,4 @@
 {
- "fired": [
-  "flag:payment",
-  "renew:1",
-  "renew:3"
- ],
- "period": "2026-11-27T11:31:10Z"
+ "fired": [],
+ "period": "2027-01-02T14:38:39.245791Z"
 }
